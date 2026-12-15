@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ersan Rafael Holstein — Pesquisa em Ciências Contábeis, Setor Público e TIC</title>
+  <meta name="description" content="Página acadêmica e profissional de Ersan Rafael Holstein: mestrando em Ciências Contábeis (UFPR), especialista MBA Controller (UFPR) e Técnico de Computação (TJPR). Publicações, iniciativas open source e pesquisas em Contabilidade Gerencial, Mensuração de Desempenho e Orçamento de TIC.">
+  <meta name="author" content="Ersan Rafael Holstein">
+  <link rel="canonical" href="https://ersanbr.github.io/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ersan Rafael Holstein — Pesquisa em Ciências Contábeis, Setor Público e TIC">
+  <meta property="og:description" content="Mestrando em Ciências Contábeis (UFPR), Especialista MBA Controller (UFPR) e Técnico de Computação (TJPR). Publicações recentes, ferramentas open source e trajetória acadêmica.">
+  <meta property="og:url" content="https://ersanbr.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/20648733?v=4">
+  <meta property="og:site_name" content="Ersan Rafael Holstein">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ersan Rafael Holstein — Ciências Contábeis, Setor Público e TIC">
+  <meta name="twitter:description" content="Publicações científicas, iniciativas tecnológicas e pesquisas em Contabilidade Gerencial, Mensuração de Desempenho e Orçamento de TIC.">
+  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/20648733?v=4">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+  <!-- Anti-FOUC Theme Initialization -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ersan Rafael Holstein",
+    "alternateName": ["HOLSTEIN, E. R.", "Holstein, Ersan R."],
+    "url": "https://ersanbr.github.io/",
+    "image": "https://avatars.githubusercontent.com/u/20648733?v=4",
+    "jobTitle": "Técnico de Computação",
+    "worksFor": {
+      "@type": "GovernmentOrganization",
+      "name": "Tribunal de Justiça do Estado do Paraná (TJPR)"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universidade Federal do Paraná (UFPR)"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Federal do Paraná (UFPR)"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidade Positivo"
+      }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Curitiba",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://orcid.org/0009-0006-6009-7758",
+      "https://lattes.cnpq.br/2346706517255454",
+      "https://www.linkedin.com/in/ersanholstein",
+      "https://github.com/ersanbr"
+    ],
+    "knowsAbout": [
+      "Ciências Contábeis",
+      "Contabilidade Gerencial",
+      "Setor Público",
+      "Sistemas de Mensuração de Desempenho",
+      "Gestão Orçamentária em TIC",
+      "Teletrabalho"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal" data-i18n="skip">Pular para o conteúdo principal</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Início — Ersan Rafael Holstein">
+        <span class="brand-monogram" aria-hidden="true">EH</span>
+        <span class="brand-name">Ersan Rafael Holstein</span>
+      </a>
+
+      <nav class="site-nav" id="nav-menu" data-i18n-aria="nav.aria" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#sobre" data-i18n="nav.about">Sobre</a></li>
+          <li><a class="nav-link" href="#pesquisa" data-i18n="nav.research">Pesquisa</a></li>
+          <li><a class="nav-link" href="#publicacoes" data-i18n="nav.publications">Publicações</a></li>
+          <li><a class="nav-link" href="#iniciativas" data-i18n="nav.initiatives">Iniciativas</a></li>
+          <li><a class="nav-link" href="#trajetoria" data-i18n="nav.career">Trajetória</a></li>
+          <li><a class="nav-link" href="#contato" data-i18n="nav.contact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" data-i18n-aria="controls.langGroup" aria-label="Selecionar idioma">
+          <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" data-i18n-aria="controls.themeToggle" aria-label="Alternar tema claro ou escuro">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" data-i18n-aria="controls.menuToggle" aria-label="Abrir menu de navegação">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Curitiba, PR — Brasil · UFPR &amp; TJPR</p>
+            <h1 class="hero-title">Ersan Rafael Holstein</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Mestrando em Ciências Contábeis (UFPR) · Especialista MBA Controller (UFPR) · Técnico de Computação (TJPR)
+            </p>
+            <p class="hero-lead" data-i18n="hero.lead">
+              Pesquisa aplicada na interseção entre Contabilidade Gerencial, Setor Público e Tecnologia da Informação e Comunicação — com foco em Sistemas de Mensuração de Desempenho, Teletrabalho e Gestão Orçamentária de TIC.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#publicacoes" data-i18n="hero.ctaPubs">Ver Publicações</a>
+              <a class="btn btn-secondary" href="#iniciativas" data-i18n="hero.ctaInit">Explorar Iniciativas</a>
+            </div>
+
+            <ul class="identity-links" data-i18n-aria="hero.linksAria" aria-label="Perfis acadêmicos e profissionais">
+              <li>
+                <a class="id-pill" href="https://orcid.org/0009-0006-6009-7758" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/>
+                  </svg>
+                  <span>ORCID 0009-0006-6009-7758</span>
+                </a>
+              </li>
+              <li>
+                <a class="id-pill" href="https://lattes.cnpq.br/2346706517255454" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                  </svg>
+                  <span data-i18n="links.lattes">Currículo Lattes</span>
+                </a>
+              </li>
+              <li>
+                <a class="id-pill" href="https://www.linkedin.com/in/ersanholstein" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a class="id-pill" href="https://github.com/ersanbr" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a class="id-pill" href="mailto:ers2003@gmail.com">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span data-i18n="links.email">E-mail</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="hero-card">
+            <div class="avatar-frame" id="avatar-frame">
+              <img
+                id="profile-avatar"
+                src="https://avatars.githubusercontent.com/u/20648733?v=4"
+                alt="Foto de perfil de Ersan Rafael Holstein"
+                data-i18n-alt="hero.avatarAlt"
+                width="220"
+                height="220"
+                loading="eager"
+              >
+            </div>
+            <div class="hero-card-meta">
+              <p class="hero-card-label" data-i18n="hero.cardLabel">Área de Concentração</p>
+              <p class="hero-card-value" data-i18n="hero.cardArea">Contabilidade Gerencial e Controladoria</p>
+              <p class="hero-card-sub" data-i18n="hero.cardInst">PPGCONT · Universidade Federal do Paraná</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="stats-strip" data-i18n-aria="stats.aria" aria-label="Indicadores de trajetória">
+          <div class="stat-item">
+            <span class="stat-value">7</span>
+            <span class="stat-label" data-i18n="stats.pubs">Publicações em Anais (2023–2026)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">10</span>
+            <span class="stat-label" data-i18n="stats.repos">Repositórios Públicos (GitHub)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">2024</span>
+            <span class="stat-label" data-i18n="stats.award">Prêmio Melhor TCC (UFPR)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-i18n="stats.sinceValue">Desde 2012</span>
+            <span class="stat-label" data-i18n="stats.sinceLabel">Atuação em TIC no Setor Público (TJPR)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre & Reconhecimento -->
+    <section class="section section-alt" id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="about.kicker">Perfil Acadêmico e Profissional</p>
+          <h2 class="section-title" data-i18n="about.title">Sobre</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio card">
+            <p data-i18n="about.bio1">
+              Mestrando em Ciências Contábeis pela Universidade Federal do Paraná (UFPR). Especialista (MBA Controller) pela UFPR (2025), graduado em Ciências Contábeis pela UFPR (2023) — premiado como Melhor Trabalho de Conclusão de Curso (TCC) do curso de Ciências Contábeis (ano-base 2023) — e graduado em Análise e Desenvolvimento de Sistemas pela Universidade Positivo (2017).
+            </p>
+            <p data-i18n="about.bio2">
+              Atua como Técnico de Computação (Servidor Público) no Tribunal de Justiça do Estado do Paraná (TJPR) desde 2012. Desenvolve pesquisas em Ciências Contábeis aplicadas ao Setor Público e à Contabilidade Gerencial, com foco em Sistemas de Mensuração de Desempenho, teletrabalho e Gestão Orçamentária em Tecnologia da Informação e Comunicação (TIC).
+            </p>
+
+            <div class="keywords-block">
+              <h3 class="subsection-label" data-i18n="about.keywordsTitle">Palavras-chave de Pesquisa</h3>
+              <ul class="tag-list">
+                <li class="tag" data-i18n="kw.1">Contabilidade Gerencial</li>
+                <li class="tag" data-i18n="kw.2">Setor Público</li>
+                <li class="tag" data-i18n="kw.3">Sistemas de Mensuração de Desempenho</li>
+                <li class="tag" data-i18n="kw.4">Gestão Orçamentária em TIC</li>
+                <li class="tag" data-i18n="kw.5">Teletrabalho</li>
+                <li class="tag" data-i18n="kw.6">Ciências Contábeis</li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="award-card">
+            <div class="award-badge">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+              <span data-i18n="award.badge">Distinção Acadêmica · 2024</span>
+            </div>
+            <h3 class="award-title" data-i18n="award.title">Melhor Trabalho de Conclusão de Curso (TCC) — Ciências Contábeis (UFPR)</h3>
+            <p class="award-desc" data-i18n="award.desc">
+              Concedido pela Universidade Federal do Paraná em 2024 (ano-base 2023) pelo estudo "Influências dos Sistemas de Mensuração de Desempenho no Desempenho de Tarefas dos Funcionários em Teletrabalho: Análise do Papel do Suporte Técnico", sob orientação da Profa. Edicreia Andrade dos Santos.
+            </p>
+            <p class="award-meta" data-i18n="award.meta">Citação bibliográfica: HOLSTEIN, E. R. · Holstein, Ersan R.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eixos de Pesquisa -->
+    <section class="section" id="pesquisa">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="research.kicker">Temas Investigados</p>
+          <h2 class="section-title" data-i18n="research.title">Eixos de Pesquisa</h2>
+          <p class="section-subtitle" data-i18n="research.subtitle">
+            Agendas de investigação que conectam controle gerencial, gestão pública baseada em evidências e ciência de dados aplicada.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <article class="card pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="research.p1Title">Sistemas de Mensuração de Desempenho &amp; Teletrabalho</h3>
+            <p data-i18n="research.p1Desc">
+              Análise dos efeitos dos sistemas de mensuração no desempenho de tarefas, desempenho contextual e papel do suporte técnico em modalidades não presenciais e híbridas no setor público.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8m-4-4v4"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="research.p2Title">Gestão Orçamentária e Governança de TIC no Setor Público</h3>
+            <p data-i18n="research.p2Desc">
+              Planejamento estratégico de TIC, execução do Plano de Contratações de Soluções de TIC (PCSTIC), análise de viabilidade econômica e conformidade com a Lei nº 14.133/2021 e a Resolução CNJ nº 468/2022.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3 data-i18n="research.p3Title">Avaliação de Desempenho Institucional</h3>
+            <p data-i18n="research.p3Desc">
+              Mensuração de resultados em fundações de amparo à pesquisa e organizações públicas mediante indicadores e proxies extraídos de relatórios institucionais longitudinais.
+            </p>
+          </article>
+
+          <article class="card pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="research.p4Title">Automação e Ciência de Dados Aplicada à Contabilidade</h3>
+            <p data-i18n="research.p4Desc">
+              Desenvolvimento de scripts e ferramentas abertas em Python e Business Intelligence para extração de dados regulatórios (CVM) e prospecção estruturada de literatura científica.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publicações Recentes -->
+    <section class="section section-alt" id="publicacoes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="pubs.kicker">Produção Bibliográfica</p>
+          <h2 class="section-title" data-i18n="pubs.title">Publicações Recentes</h2>
+          <p class="section-subtitle" data-i18n="pubs.subtitle">
+            Trabalhos completos publicados em anais de congressos científicos nacionais e internacionais (2023–2026), sincronizados com o Currículo Lattes e o ORCID.
+          </p>
+        </div>
+
+        <!-- Controls & Filters -->
+        <div class="pub-controls card">
+          <div class="filter-row">
+            <div class="filter-group" role="group" data-i18n-aria="pubs.yearFilterAria" aria-label="Filtrar por ano">
+              <span class="filter-label" data-i18n="pubs.filterYear">Ano:</span>
+              <button type="button" class="filter-chip is-active" data-filter-year="all" data-i18n="pubs.allYears">Todas</button>
+              <button type="button" class="filter-chip" data-filter-year="2026">2026</button>
+              <button type="button" class="filter-chip" data-filter-year="2025">2025</button>
+              <button type="button" class="filter-chip" data-filter-year="2024">2024</button>
+              <button type="button" class="filter-chip" data-filter-year="2023">2023</button>
+            </div>
+
+            <div class="filter-group" role="group" data-i18n-aria="pubs.topicFilterAria" aria-label="Filtrar por tema">
+              <span class="filter-label" data-i18n="pubs.filterTopic">Tema:</span>
+              <button type="button" class="filter-chip is-active" data-filter-topic="all" data-i18n="pubs.allTopics">Todos os temas</button>
+              <button type="button" class="filter-chip" data-filter-topic="avaliacao" data-i18n="pubs.topicEval">Avaliação de Desempenho</button>
+              <button type="button" class="filter-chip" data-filter-topic="orcamento" data-i18n="pubs.topicBudget">Orçamento &amp; TIC</button>
+              <button type="button" class="filter-chip" data-filter-topic="teletrabalho" data-i18n="pubs.topicTelework">Mensuração &amp; Teletrabalho</button>
+            </div>
+          </div>
+
+          <div class="search-row">
+            <label class="search-field" for="pub-search">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="pub-search"
+                placeholder="Buscar por título, evento, coautor ou palavra-chave..."
+                data-i18n-placeholder="pubs.searchPlaceholder"
+                data-i18n-aria="pubs.searchAria"
+                aria-label="Buscar publicações"
+              >
+            </label>
+            <p class="pub-counter" id="pub-counter" aria-live="polite" data-i18n="pubs.counterInitial">Exibindo 7 de 7 publicações</p>
+          </div>
+        </div>
+
+        <!-- Publications List -->
+        <div class="pub-list" id="pub-list">
+          <!-- Pub 1 -->
+          <article class="card pub-card" data-pub-id="pub-1" data-year="2026" data-topic="avaliacao">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2026</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISSN 2179-8117</span>
+            </div>
+            <h3 class="pub-title">
+              Avaliação de desempenho de uma fundação de amparo à pesquisa por meio de indicadores: evidências dos relatórios institucionais (2019-2024)
+            </h3>
+            <p class="pub-authors">
+              SILVA, G. C. L.; <strong>HOLSTEIN, E. R.</strong>; SANTOS, E. A.; BERNETT, D.
+            </p>
+            <p class="pub-venue">
+              <em>16º Congresso UFSC de Controladoria e Finanças</em> · Florianópolis, 2026
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Gestão de recursos públicos</li>
+              <li class="tag-sm">Proxies de desempenho</li>
+              <li class="tag-sm">Teletrabalho</li>
+              <li class="tag-sm">Modelo híbrido de trabalho</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://fepese-congressos.s3.amazonaws.com/16-congresso/app_3_events/ev_97/sub_2734/conf_113_own_16063_1777209369913hBdFYcv1Ialt.OAhtdwpwaheJBB.wWmioQgHGOEBDKFuRwJ978l40aAwZWzMvW0rbKhKKQnlDPrYTywUlG70BFAPBGoc9giHywSvJBUJxgnwjc3BgiSgWVggLF_4eitc3r_Mhg" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-1" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-1" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 2 -->
+          <article class="card pub-card" data-pub-id="pub-2" data-year="2026" data-topic="avaliacao">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2026</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISSN 3086-8955</span>
+            </div>
+            <h3 class="pub-title">
+              Avaliação de desempenho de uma Fundação de Amparo à Pesquisa por meio de indicadores: evidências dos relatórios institucionais (2019–2024)
+            </h3>
+            <p class="pub-authors">
+              SILVA, G. C. L.; <strong>HOLSTEIN, E. R.</strong>; SANTOS, E. A.; BERNETT, D.
+            </p>
+            <p class="pub-venue">
+              <em>XXXI Seminário Acadêmico em Contabilidade — Anais do Seminário Acadêmico de Contabilidade (SEAC)</em> · Curitiba, 2026
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Gestão de recursos públicos</li>
+              <li class="tag-sm">Proxies de desempenho</li>
+              <li class="tag-sm">Teletrabalho</li>
+              <li class="tag-sm">Modelo híbrido de trabalho</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://www.even3.com.br/anais/anais-seminario-estudos-avancados-contabilidade-seac/1674449-avaliacao-de-desempenho-de-uma-fundacao-de-amparo-a-pesquisa-por-meio-de-indicadores--evidencias-dos-relatorios-/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-2" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-2" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 3 -->
+          <article class="card pub-card" data-pub-id="pub-3" data-year="2025" data-topic="orcamento">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2025</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISSN 2177-3866</span>
+            </div>
+            <h3 class="pub-title">
+              Gestão do Orçamento na Área de Tecnologia da Informação e Comunicação: Análise em um Órgão Público
+            </h3>
+            <p class="pub-authors">
+              <strong>HOLSTEIN, E. R.</strong>; COSTA, F. A.; SANTOS, E. A.
+            </p>
+            <p class="pub-venue">
+              <em>XXVIII SemeAd — Seminários em Administração da Universidade de São Paulo</em> · São Paulo, 2025
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Gestão Orçamentária</li>
+              <li class="tag-sm">Tecnologia da Informação e Comunicação</li>
+              <li class="tag-sm">Planejamento Estratégico</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://login.semead.com.br/28semead/anais/resumo.php?cod_trabalho=1786" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-3" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-3" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 4 -->
+          <article class="card pub-card" data-pub-id="pub-4" data-year="2025" data-topic="orcamento">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2025</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISBN 978-65-272-2090-9</span>
+            </div>
+            <h3 class="pub-title">
+              Planejamento Estratégico em TIC: Proposta de Intervenção para Melhoria da Gestão Orçamentária em Órgão do Judiciário
+            </h3>
+            <p class="pub-authors">
+              <strong>HOLSTEIN, E. R.</strong>; COSTA, F. A.; SANTOS, E. A.
+            </p>
+            <p class="pub-venue">
+              <em>XXX Semana de Estudos Avançados em Contabilidade — SEAC UFPR</em> · Curitiba, 2025
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Gestão Orçamentária</li>
+              <li class="tag-sm">Planejamento Estratégico</li>
+              <li class="tag-sm">Compras públicas</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://www.even3.com.br/anais/anais-seac/1226107-planejamento-estrategico-em-tic--proposta-de-intervencao-para-melhoria-da-gestao-orcamentaria-em-orgao-do-judici/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-4" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-4" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 5 -->
+          <article class="card pub-card" data-pub-id="pub-5" data-year="2024" data-topic="teletrabalho">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2024</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISSN 2676-0061</span>
+            </div>
+            <h3 class="pub-title">
+              Influências dos Sistemas de Mensuração de Desempenho no Desempenho de Tarefas dos Funcionários em Teletrabalho: Análise do Papel do Suporte Técnico
+            </h3>
+            <p class="pub-authors">
+              CORDOVA, B. C.; COSTA, F. A.; <strong>HOLSTEIN, E. R.</strong>; SANTOS, E. A.
+            </p>
+            <p class="pub-venue">
+              <em>21º Congresso USP de Iniciação Científica em Contabilidade</em> · São Paulo, 2024
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Setor Público</li>
+              <li class="tag-sm">Sistemas de Mensuração de Desempenho</li>
+              <li class="tag-sm">Desempenho de Tarefas</li>
+              <li class="tag-sm">Teletrabalho</li>
+              <li class="tag-sm">Suporte Técnico</li>
+            </ul>
+            <div class="pub-actions">
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-5" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-5" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 6 -->
+          <article class="card pub-card" data-pub-id="pub-6" data-year="2024" data-topic="teletrabalho">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2024</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISBN 978-65-5493-015-4</span>
+            </div>
+            <h3 class="pub-title">
+              O Desempenho Contextual de Indivíduos em Modalidades de Trabalho não Presencial são Influenciados pelo Sistema de Mensuração de Desempenho
+            </h3>
+            <p class="pub-authors">
+              COSTA, F. A.; CORDOVA, B. C.; <strong>HOLSTEIN, E. R.</strong>; SANTOS, E. A.; SALLABERRY, J. D.
+            </p>
+            <p class="pub-venue">
+              <em>I Congresso UNC de Ciência e Inovação</em> · Mafra, 2024 · v. 1
+            </p>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://www.researchgate.net/publication/386245044_ANAIS_DO_I_CONGRESSO_UNC_DE_CIENCIA_E_INOVACAO#pf1e" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-6" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-6" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+
+          <!-- Pub 7 -->
+          <article class="card pub-card" data-pub-id="pub-7" data-year="2023" data-topic="teletrabalho">
+            <div class="pub-meta-top">
+              <span class="badge badge-year">2023</span>
+              <span class="badge badge-type" data-i18n="pubs.badgeProceedings">Trabalho Completo em Anais</span>
+              <span class="pub-identifier">ISBN 978-65-272-0355-1</span>
+            </div>
+            <h3 class="pub-title">
+              Influências do Sistema de Mensuração de Desempenho no Desempenho Contextual de Indivíduos em Teletrabalho
+            </h3>
+            <p class="pub-authors">
+              COSTA, F. A.; CORDOVA, B. C.; <strong>HOLSTEIN, E. R.</strong>; SANTOS, E. A.; SALLABERRY, J. D.
+            </p>
+            <p class="pub-venue">
+              <em>V International Conference in Management and Accounting (ICMA)</em> · Chapecó, 2023 · Even3
+            </p>
+            <ul class="tag-list pub-tags">
+              <li class="tag-sm">Atividades finalísticas</li>
+              <li class="tag-sm">Contabilidade Gerencial</li>
+              <li class="tag-sm">Sistemas de Mensuração de Desempenho</li>
+              <li class="tag-sm">Desempenho Contextual</li>
+              <li class="tag-sm">Teletrabalho</li>
+            </ul>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-primary" href="https://eventos.unochapeco.edu.br/anais/icma-2023/713341-influencias-do-sistema-de-mensuracao-de-desempenho-no-desempenho-contextual-de-individuos-em-teletrabalho/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="pubs.accessPaper">Acessar trabalho</span>
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="abnt" data-pub-id="pub-7" data-i18n="pubs.copyAbnt">Copiar ABNT</button>
+              <button type="button" class="btn-sm copy-btn" data-copy-type="bibtex" data-pub-id="pub-7" data-i18n="pubs.copyBibtex">Copiar BibTeX</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state card" id="pub-empty" hidden>
+          <p data-i18n="pubs.empty">Nenhuma publicação encontrada para os filtros selecionados.</p>
+          <button type="button" class="btn btn-secondary" id="pub-reset" data-i18n="pubs.resetFilters">Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Iniciativas, Software & Trabalhos Acadêmicos -->
+    <section class="section" id="iniciativas">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="init.kicker">Código Aberto &amp; Trabalhos de Conclusão</p>
+          <h2 class="section-title" data-i18n="init.title">Iniciativas &amp; Pesquisas Aplicadas</h2>
+          <p class="section-subtitle" data-i18n="init.subtitle">
+            Ferramentas de código aberto para pesquisa contábil e automação institucional, além das monografias desenvolvidas na graduação e pós-graduação.
+          </p>
+        </div>
+
+        <!-- Subgrid 1: GitHub Open Source -->
+        <div class="subgrid-block">
+          <h3 class="subsection-heading">
+            <span data-i18n="init.ossTitle">Projetos Open Source &amp; Ferramentas (GitHub)</span>
+            <a class="inline-more" href="https://github.com/ersanbr?tab=repositories" target="_blank" rel="noopener noreferrer" data-i18n="init.viewAllRepos">Ver todos no GitHub →</a>
+          </h3>
+
+          <div class="projects-grid">
+            <article class="card project-card">
+              <div class="project-top">
+                <span class="lang-pill lang-python">Python</span>
+                <span class="meta-muted">Apache-2.0 · 2025</span>
+              </div>
+              <h4 class="project-title">ExportaFormularioReferenciaCVM</h4>
+              <p class="project-desc" data-i18n="init.p1Desc">
+                Ferramenta em Python para exportar dados de membros de comitês a partir do Formulário de Referência da Comissão de Valores Mobiliários (CVM), apoiando coletas empíricas em governança corporativa.
+              </p>
+              <a class="project-link" href="https://github.com/ersanbr/ExportaFormularioReferenciaCVM" target="_blank" rel="noopener noreferrer">
+                github.com/ersanbr/ExportaFormularioReferenciaCVM
+              </a>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-top">
+                <span class="lang-pill lang-python">Python</span>
+                <span class="meta-muted">2022</span>
+              </div>
+              <h4 class="project-title">extrai_resumo_palavraschaves_artigos</h4>
+              <p class="project-desc" data-i18n="init.p2Desc">
+                Script em Python desenvolvido para automatizar a extração de resumos e palavras-chave de artigos científicos, agilizando revisões sistemáticas e triagens bibliográficas.
+              </p>
+              <a class="project-link" href="https://github.com/ersanbr/extrai_resumo_palavraschaves_artigos" target="_blank" rel="noopener noreferrer">
+                github.com/ersanbr/extrai_resumo_palavraschaves_artigos
+              </a>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-top">
+                <span class="lang-pill lang-java">Java</span>
+                <span class="meta-muted">2018</span>
+              </div>
+              <h4 class="project-title">ExportacaoCPJ</h4>
+              <p class="project-desc" data-i18n="init.p3Desc">
+                Aplicação em Java para exportação estruturada em HTML de processos, andamentos e documentos cadastrados no sistema jurídico CPJ.
+              </p>
+              <a class="project-link" href="https://github.com/ersanbr/ExportacaoCPJ" target="_blank" rel="noopener noreferrer">
+                github.com/ersanbr/ExportacaoCPJ
+              </a>
+            </article>
+
+            <article class="card project-card">
+              <div class="project-top">
+                <span class="lang-pill lang-shell">Shell &amp; PowerShell</span>
+                <span class="meta-muted">2018</span>
+              </div>
+              <h4 class="project-title" data-i18n="init.p4Title">Automação de Infraestrutura (Nginx &amp; DNS IPv6)</h4>
+              <p class="project-desc" data-i18n="init.p4Desc">
+                Utilitários de operação: restaura_nginx (verificação de disponibilidade via fping/curl com reinicialização automatizada) e dynv6-powershell (atualização dinâmica de DNS IPv6).
+              </p>
+              <div class="project-multi-links">
+                <a class="project-link" href="https://github.com/ersanbr/restaura_nginx" target="_blank" rel="noopener noreferrer">restaura_nginx</a>
+                <span aria-hidden="true">·</span>
+                <a class="project-link" href="https://github.com/ersanbr/dynv6-powershell" target="_blank" rel="noopener noreferrer">dynv6-powershell</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Subgrid 2: Monografias e TCCs -->
+        <div class="subgrid-block">
+          <h3 class="subsection-heading" data-i18n="init.thesesTitle">Monografias e Trabalhos de Conclusão (Pesquisas Aplicadas)</h3>
+
+          <div class="theses-grid">
+            <article class="card thesis-card">
+              <span class="badge badge-type" data-i18n="init.t1Badge">Especialização MBA Controller · UFPR (2024–2026)</span>
+              <h4 class="thesis-title">Diagnóstico e Aperfeiçoamento do Orçamento em TIC em um Órgão Público</h4>
+              <p class="thesis-advisor" data-i18n="init.t1Advisor">Orientação: Profa. Edicreia Andrade dos Santos</p>
+            </article>
+
+            <article class="card thesis-card">
+              <span class="badge badge-award" data-i18n="init.t2Badge">Graduação em Ciências Contábeis · UFPR (2023) · Melhor TCC</span>
+              <h4 class="thesis-title">Influências dos Sistemas de Mensuração de Desempenho no Desempenho de Tarefas dos Funcionários em Teletrabalho: Análise do Papel do Suporte Técnico</h4>
+              <p class="thesis-advisor" data-i18n="init.t2Advisor">Orientação: Profa. Edicreia Andrade dos Santos</p>
+            </article>
+
+            <article class="card thesis-card">
+              <span class="badge badge-type" data-i18n="init.t3Badge">Graduação em Análise e Desenv. de Sistemas · Univ. Positivo (2017)</span>
+              <h4 class="thesis-title">SmallBI: Solução baseada em Data Warehouse e Business Intelligence para empresas individuais, micro, pequenas e médias</h4>
+              <p class="thesis-advisor" data-i18n="init.t3Advisor">Orientação: Prof. Cleverson Avelino Ferreira</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trajetória Acadêmica e Profissional -->
+    <section class="section section-alt" id="trajetoria">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="career.kicker">Formação &amp; Experiência</p>
+          <h2 class="section-title" data-i18n="career.title">Trajetória Acadêmica e Profissional</h2>
+        </div>
+
+        <div class="career-grid">
+          <!-- Formação Acadêmica -->
+          <div class="card career-column">
+            <h3 class="career-col-title" data-i18n="career.eduTitle">Formação Acadêmica</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-period" data-i18n="career.edu1Period">2025 – Atual</span>
+                <h4 class="timeline-role" data-i18n="career.edu1Role">Mestrado em Contabilidade (em andamento)</h4>
+                <p class="timeline-org" data-i18n="career.edu1Org">Universidade Federal do Paraná (UFPR)</p>
+                <p class="timeline-detail" data-i18n="career.edu1Detail">Área: Contabilidade Gerencial e Controladoria · Orientadora: Edicreia Andrade dos Santos</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2024 – 2026</span>
+                <h4 class="timeline-role" data-i18n="career.edu2Role">Especialização — MBA Controller (360h)</h4>
+                <p class="timeline-org">Universidade Federal do Paraná (UFPR)</p>
+                <p class="timeline-detail" data-i18n="career.edu2Detail">Conclusão oficial registrada no ORCID em 08/2025 (ciclo acadêmico 2024–2026 no Lattes).</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2020 – 2023</span>
+                <h4 class="timeline-role" data-i18n="career.edu3Role">Bacharelado em Ciências Contábeis</h4>
+                <p class="timeline-org">Universidade Federal do Paraná (UFPR)</p>
+                <p class="timeline-detail" data-i18n="career.edu3Detail">Premiado como Melhor Trabalho de Conclusão de Curso (TCC) do ano-base 2023.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-period">2015 – 2017</span>
+                <h4 class="timeline-role" data-i18n="career.edu4Role">Tecnólogo em Análise e Desenvolvimento de Sistemas</h4>
+                <p class="timeline-org">Universidade Positivo (Curitiba, PR)</p>
+                <p class="timeline-detail" data-i18n="career.edu4Detail">TCC em Data Warehouse e Business Intelligence aplicado a micro, pequenas e médias empresas.</p>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Atuação Profissional -->
+          <div class="card career-column">
+            <h3 class="career-col-title" data-i18n="career.workTitle">Atuação Profissional</h3>
+            <div class="work-header">
+              <span class="timeline-period" data-i18n="career.workPeriod">12/2012 – Atual · 35h/sem</span>
+              <h4 class="timeline-role" data-i18n="career.workRole">Técnico de Computação (Servidor Público)</h4>
+              <p class="timeline-org" data-i18n="career.workOrg">Tribunal de Justiça do Estado do Paraná (TJPR) · Curitiba, PR</p>
+            </div>
+            <ul class="work-highlights">
+              <li data-i18n="career.work1">
+                <strong>Governança e Orçamento de TIC:</strong> planejamento de contratações de soluções tecnológicas, análise de viabilidade técnica e econômica e conformidade normativa.
+              </li>
+              <li data-i18n="career.work2">
+                <strong>Artefatos de Contratação Pública:</strong> elaboração, análise e revisão de ETP, Termos de Referência (TR), DOD, Mapas de Gerenciamento de Riscos, pesquisas de mercado e estimativas de custos.
+              </li>
+              <li data-i18n="career.work3">
+                <strong>PCSTIC e Apoio à Decisão:</strong> planejamento, monitoramento e atualização do Plano de Contratações de Soluções de TIC, acompanhamento da execução orçamentária, indicadores e relatórios executivos.
+              </li>
+              <li data-i18n="career.work4">
+                <strong>Normatização e Conformidade:</strong> desenvolvimento de normas internas, manuais e modelos documentais alinhados à Lei nº 14.133/2021 e à Resolução CNJ nº 468/2022, com assessoramento técnico às unidades.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Idiomas -->
+        <div class="languages-bar card">
+          <h3 class="languages-title" data-i18n="career.langTitle">Idiomas</h3>
+          <ul class="languages-list">
+            <li>
+              <strong data-i18n="career.langPt">Português</strong>
+              <span class="meta-muted" data-i18n="career.langPtLevel">Nativo</span>
+            </li>
+            <li>
+              <strong data-i18n="career.langEn">Inglês</strong>
+              <span class="meta-muted" data-i18n="career.langEnLevel">Compreende, fala, lê e escreve razoavelmente</span>
+            </li>
+            <li>
+              <strong data-i18n="career.langEs">Espanhol</strong>
+              <span class="meta-muted" data-i18n="career.langEsLevel">Compreensão básica (pouco)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato & Perfis -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="contact.kicker">Redes &amp; Contato Acadêmico</p>
+          <h2 class="section-title" data-i18n="contact.title">Contato e Perfis Oficiais</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Para convites acadêmicos, coautorias, bancas, pareceres ou diálogo sobre pesquisas em Contabilidade e TIC no Setor Público.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="card contact-card" href="mailto:ers2003@gmail.com">
+            <span class="contact-label" data-i18n="contact.emailLabel">E-mail</span>
+            <span class="contact-value">ers2003@gmail.com</span>
+          </a>
+
+          <a class="card contact-card" href="https://orcid.org/0009-0006-6009-7758" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">ORCID iD</span>
+            <span class="contact-value">0009-0006-6009-7758</span>
+          </a>
+
+          <a class="card contact-card" href="https://lattes.cnpq.br/2346706517255454" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label" data-i18n="contact.lattesLabel">Currículo Lattes</span>
+            <span class="contact-value">ID 2346706517255454</span>
+          </a>
+
+          <a class="card contact-card" href="https://www.linkedin.com/in/ersanholstein" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">/in/ersanholstein</span>
+          </a>
+
+          <a class="card contact-card" href="https://github.com/ersanbr" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@ersanbr</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-copy" data-i18n="footer.copy">© 2026 Ersan Rafael Holstein · Curitiba, PR — Brasil</p>
+        <p class="footer-note" data-i18n="footer.note">
+          Conteúdo baseado nos registros públicos do Currículo Lattes, ORCID e GitHub · Atualizado em dezembro de 2026.
+        </p>
+      </div>
+      <a class="footer-top" href="#topo" data-i18n="footer.backTop">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
